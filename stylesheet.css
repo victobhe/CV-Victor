@@ -37,13 +37,8 @@ body {
   text-align: center;
 }
 
-#picture {
-  width: 30%;
-  border-radius: 100%
-}
 
-#experience {
-  height: 200vh;
+.experience {
   display: flex;
   flex-direction: column;
   padding: 20px;
@@ -75,11 +70,22 @@ hr {
   margin-bottom: 10px;
 }
 
+
 img {
-  width: 90%;
   border: var(--accent) solid 2px;
+  width: 150px;          /* samme størrelse som bildet har nå */
+  height: 150px;
+  overflow: hidden;      /* skjuler det som havner utenfor */
+  border-radius: 50%;
+  margin: 20px;
+}
+.picture {
   width: 30%;
-  border-radius: 100%
+  border-radius: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.3);          /* 1.3 = 30 % zoom, juster etter smak */
+  transform-origin: 50% 30%; 
 }
 
 .button {
