@@ -1,5 +1,4 @@
 :root {
-  --header_color: #222831;
   --background: #393E46;
   --accent: #00ADB5;
   --text_color: #EEEEEE;
@@ -24,7 +23,7 @@ body {
 }
 
 #header {
-  background-color: var(--header_color);
+  background-color: #222831;
   display: flex;
   flex-direction: row;
   height: 22vh;
